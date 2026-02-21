@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Stok Barang</title>
+
+    <!-- Bootstrap -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body class="bg-light">
+
+<div class="wrapper">
+
+    <!-- SIDEBAR -->
+      <div class="sidebar">
+        <h2 class="mb-4">Menu</h2>
+        <ul class="menu">
+            <li><a href="To Do.html">To Do List</a></li>
+            <li><a href="index.html" class="active">Stok Barang</a></li>
+            <li><a href="Laundry.html">Laundry</a></li>
+        </ul>
+    </div>
+
+    <!-- CONTENT -->
+    <div class="content">
+        <div class="container mt-5">
+
+            <!-- JUDUL -->
+            <h2 class="mb-4 text-center">Stok Barang</h2>
+
+            <!-- CARD -->
+            <div class="stock-card">
+
+                <!-- HEADER + PILLS -->
+                <div class="card-header-custom">
+                    <div class="category-tabs">
+                        <button class="tab active" onclick="showTable(event,'kantor')">Barang Kantor</button>
+                        <button class="tab" onclick="showTable(event,'kebersihan')">Barang Kebersihan</button>
+                        <button class="tab" onclick="showTable(event,'skincare')">Skincare</button>
+                        <button class="tab" onclick="showTable(event,'showcase')">Showcase</button>
+                    </div>
+                </div>
+
+                <!-- TABEL KANTOR -->
+                <div class="table-wrapper" id="kantor">
+                    <table class="table table-striped mb-0">
+                        <thead class="table-primary">
+                            <tr>
+                                <th>No</th>
+                                <th>Nama Barang</th>
+                                <th>Stok</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>1</td>
+                                <td>Kopi hitam</td>
+                                <td><input type="number" class="form-control stock-input" data-key="Kantor-Kopi hitam" placeholder="Jumlah"></td>
+                            </tr>
+                            <tr>
+                                <td>2</td>
+                                <td>Kopi susu</td>
+                                <td><input type="number" class="form-control stock-input" data-key="Kantor-Kopi susu" placeholder="Jumlah"></td>
+                            </tr>
+                            <tr>
+                                <td>3</td>
+                                <td>Gula</td>
+                                <td><input type="number" class="form-control stock-input" data-key="Kantor-Gula" placeholder="Jumlah"></td>
+                            </tr>
+                            <tr>
+                                <td>4</td>
+                                <td>Bon cabe</td>
+                                <td><input type="number" class="form-control stock-input" data-key="Kantor-Bon cabe" placeholder="Jumlah"></td>
+                            </tr>
+                            <tr>
+                                <td>5</td>
+                                <td>Kecap</td>
+                                <td><input type="number" class="form-control stock-input" data-key="Kantor-Kecap" placeholder="Jumlah"></td>
+                            </tr>
+                            <tr>
+                                <td>6</td>
+                                <td>Saos</td>
+                                <td><input type="number" class="form-control stock-input" data-key="Kantor-saos" placeholder="Jumlah"></td>
+                            </tr>
+                            <tr>
+                                <td>7</td>
+                                <td>Permen</td>
+                                <td><input type="number" class="form-control stock-input" data-key="Kantor-Permen" placeholder="Jumlah"></td>
+                            </tr>
+                            <tr>
+                                <td>8</td>
+                                <td>Snack Lantai 3</td>
+                                <td><input type="number" class="form-control stock-input" data-key="Kantor-Snack lt3" placeholder="Jumlah"></td>
+                            </tr>
+                            <tr>
+                                <td>9</td>
+                                <td>Teh</td>
+                                <td><input type="number" class="form-control stock-input" data-key="Kantor-Teh" placeholder="Jumlah"></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- TABEL KEBERSIHAN -->
+                <div class="table-wrapper d-none" id="kebersihan">
+                    <table class="table table-striped mb-0">
+                        <thead class="table-primary">
+                            <tr>
+                                <th>No</th>
+                                <th>Nama Barang</th>
+                                <th>Stok</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>1</td>
+                                <td>Tisu Toilet</td>
+                                <td><input type="number" class="form-control stock-input" data-key="Kebersihan-Tisu toilet" placeholder="Jumlah"></td>
+                            </tr>
+                            <tr>
+                                <td>2</td>
+                                <td>Sponge</td>
+                                <td><input type="number" class="form-control stock-input" data-key="Kebersihan-Sponge" placeholder="Jumlah"></td>
+                            </tr>
+                             <tr>
+                                <td>3</td>
+                                <td>Sabun cuci stainles</td>
+                                <td><input type="number" class="form-control stock-input" data-key="Kebersihan-Sabun cuci stainles" placeholder="Jumlah"></td>
+                            </tr>
+                             <tr>
+                                <td>4</td>
+                                <td>Microfiber</td>
+                                <td><input type="number" class="form-control stock-input" data-key="Kebersihan-Microfiber" placeholder="Jumlah"></td>
+                            </tr>
+                             <tr>
+                                <td>5</td>
+                                <td>Sabun cuci tangan</td>
+                                <td><input type="number" class="form-control stock-input" data-key="Kebersihan-Sabun cuci tangan" placeholder="Jumlah"></td>
+                            </tr>
+                             <tr>
+                                <td>6</td>
+                                <td>Super pell</td>
+                                <td><input type="number" class="form-control stock-input" data-key="Kebersihan-Super pel" placeholder="Jumlah"></td>
+                            </tr>
+                             <tr>
+                                <td>7</td>
+                                <td>Wipol</td>
+                                <td><input type="number" class="form-control stock-input" data-key="Kebersihan-Wipol" placeholder="Jumlah"></td>
+                            </tr>
+                             <tr>
+                                <td>8</td>
+                                <td>Sunlight</td>
+                                <td><input type="number" class="form-control stock-input" data-key="Kebersihan-Sunlight" placeholder="Jumlah"></td>
+                            </tr>
+                             <tr>
+                                <td>9</td>
+                                <td>Harpic</td>
+                                <td><input type="number" class="form-control stock-input" data-key="Kebersihan-Harpic" placeholder="Jumlah"></td>
+                            </tr>
+                             <tr>
+                                <td>10</td>
+                                <td>Kanebo</td>
+                                <td><input type="number" class="form-control stock-input" data-key="Kebersihan-Kanebo" placeholder="Jumlah"></td>
+                            </tr>
+                             <tr>
+                                <td>11</td>
+                                <td>Trash bag Besar</td>
+                                <td><input type="number" class="form-control stock-input" data-key="Kebersihan-Trashbag besar" placeholder="Jumlah"></td>
+                            </tr>
+                             <tr>
+                                <td>12</td>
+                                <td>Trash bag Kecil</td>
+                                <td><input type="number" class="form-control stock-input" data-key="Kebersihan-Trashbag kecil" placeholder="Jumlah"></td>
+                            </tr>
+                             <tr>
+                                <td>13</td>
+                                <td>Kamper</td>
+                                <td><input type="number" class="form-control stock-input" data-key="Kebersihan-Kamper" placeholder="Jumlah"></td>
+                            </tr>
+                             <tr>
+                                <td>14</td>
+                                <td>Sabun</td>
+                                <td><input type="number" class="form-control stock-input" data-key="Kebersihan-Sabun" placeholder="Jumlah"></td>
+                            </tr>
+                             <tr>
+                                <td>15</td>
+                                <td>Sampo</td>
+                                <td><input type="number" class="form-control stock-input" data-key="Kebersihan-Sampo" placeholder="Jumlah"></td>
+                            </tr>
+                             <tr>
+                                <td>16</td>
+                                <td>Mr. Muscle</td>
+                                <td><input type="number" class="form-control stock-input" data-key="Kebersihan-Mr.muscle" placeholder="Jumlah"></td>
+                            </tr>
+                             <tr>
+                                <td>17</td>
+                                <td>Stella otomatis</td>
+                                <td><input type="number" class="form-control stock-input" data-key="Kebersihan-Stella otomatis" placeholder="Jumlah"></td>
+                            </tr>
+                             <tr>
+                                <td>18</td>
+                                <td>Loxus</td>
+                                <td><input type="number" class="form-control stock-input" data-key="Kebersihan-Loxus" placeholder="Jumlah"></td>
+                            </tr>
+                             <tr>
+                                <td>19</td>
+                                <td>fly away</td>
+                                <td><input type="number" class="form-control stock-input" data-key="Kebersihan-Fly away" placeholder="Jumlah"></td>
+                            </tr>
+                             <tr>
+                                <td>20</td>
+                                <td>Zhongsanqing</td>
+                                <td><input type="number" class="form-control stock-input" data-key="Kebersihan-Zhongsanqing" placeholder="Jumlah"></td>
+                            </tr>
+                             <tr>
+                                <td>21</td>
+                                <td>Vixal</td>
+                                <td><input type="number" class="form-control stock-input" data-key="Kebersihan-Vixal" placeholder="Jumlah"></td>
+                            </tr>
+                             <tr>
+                                <td>22</td>
+                                <td>Stella gantung</td>
+                                <td><input type="number" class="form-control stock-input" data-key="Kebersihan-Stella gantung" placeholder="Jumlah"></td>
+                            </tr>
+                             <tr>
+                                <td>23</td>
+                                <td>Toilet Cleaning Gel</td>
+                                <td><input type="number" class="form-control stock-input" data-key="Kebersihan-Toilet Cleaning Gel" placeholder="Jumlah"></td>
+                            </tr>
+                            <tr>
+                                <td>24</td>
+                                <td>Keset</td>
+                                <td><input type="number" class="form-control stock-input" data-key="Kebersihan-Keset" placeholder="Jumlah"></td>
+                            </tr>
+                            <tr>
+                                <td>25</td>
+                                <td>Sikat gigi</td>
+                                <td><input type="number" class="form-control stock-input" data-key="Kebersihan-Sikat gigi" placeholder="Jumlah"></td>
+                            </tr>
+                            <tr>
+                                <td>26</td>
+                                <td>Sikat</td>
+                                <td><input type="number" class="form-control stock-input" data-key="Kebersihan-Sikat" placeholder="Jumlah"></td>
+                            </tr>
+                            <tr>
+                                <td>27</td>
+                                <td>Sapu</td>
+                                <td><input type="number" class="form-control stock-input" data-key="Kebersihan-Sapu" placeholder="Jumlah"></td>
+                            </tr>
+                            <tr>
+                                <td>28</td>
+                                <td>Ember</td>
+                                <td><input type="number" class="form-control stock-input" data-key="Kebersihan-Ember" placeholder="Jumlah"></td>
+                            </tr>
+                            <tr>
+                                <td>29</td>
+                                <td>Pel'an</td>
+                                <td><input type="number" class="form-control stock-input" data-key="Kebersihan-Pel'" placeholder="Jumlah"></td>
+                            </tr>
+                            <tr>
+                                <td>30</td>
+                                <td>Kemoceng</td>
+                                <td><input type="number" class="form-control stock-input" data-key="Kebersihan-Kemoceng" placeholder="Jumlah"></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- TABEL SKINCARE -->
+                <div class="table-wrapper d-none" id="skincare">
+                    <table class="table table-striped mb-0">
+                        <thead class="table-primary">
+                            <tr>
+                                <th>No</th>
+                                <th>Nama Barang</th>
+                                <th>Stok</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                             <tr>
+                                <td>1</td>
+                                <td>Handbody</td>
+                                <td><input type="number" class="form-control stock-input" data-key="Skincare-Handbody" placeholder="Jumlah"></td>
+                            </tr>
+                             <tr>
+                                <td>2</td>
+                                <td>Deodorant</td>
+                                <td><input type="number" class="form-control stock-input" data-key="Skincare-Deodorant" placeholder="Jumlah"></td>
+                            </tr>
+                             <tr>
+                                <td>3</td>
+                                <td>Ikat rambut</td>
+                                <td><input type="number" class="form-control stock-input" data-key="Skincare-Ikat rambut" placeholder="Jumlah"></td>
+                            </tr>
+                             <tr>
+                                <td>4</td>
+                                <td>Kapas</td>
+                                <td><input type="number" class="form-control stock-input" data-key="Skincare-Kapas" placeholder="Jumlah"></td>
+                            </tr>
+                             <tr>
+                                <td>5</td>
+                                <td>Softext</td>
+                                <td><input type="number" class="form-control stock-input" data-key="Skincare-Softex" placeholder="Jumlah"></td>
+                            </tr>
+                             <tr>
+                                <td>6</td>
+                                <td>Cutton Bud</td>
+                                <td><input type="number" class="form-control stock-input" data-key="Skincare-Cuttonbud" placeholder="Jumlah"></td>
+                            </tr>
+                             <tr>
+                                <td>7</td>
+                                <td>Pantyliner</td>
+                                <td><input type="number" class="form-control stock-input" data-key="Skincare-Pantyliner" placeholder="Jumlah"></td>
+                            </tr>
+                             <tr>
+                                <td>8</td>
+                                <td>Peniti</td>
+                                <td><input type="number" class="form-control stock-input" data-key="Skincare-Peniti" placeholder="Jumlah"></td>
+                            </tr>
+                             <tr>
+                                <td>9</td>
+                                <td>Parvum VIP</td>
+                                <td><input type="number" class="form-control stock-input" data-key="Skincare-Parfum vip" placeholder="Jumlah"></td>
+                            </tr>
+                             <tr>
+                                <td>10</td>
+                                <td>Sabun Cuci Muka</td>
+                                <td><input type="number" class="form-control stock-input" data-key="Skincare-Sabun cuci muka" placeholder="Jumlah"></td>
+                            </tr>
+                             <tr>
+                                <td>11</td>
+                                <td>Sunscreen</td>
+                                <td><input type="number" class="form-control stock-input" data-key="Skincare-Sunscreen" placeholder="Jumlah"></td>
+                            </tr>
+                             <tr>
+                                <td>12</td>
+                                <td>Handbody VIP</td>
+                                <td><input type="number" class="form-control stock-input" data-key="Skincare-Handbody vip" placeholder="Jumlah"></td>
+                            </tr>
+                             <tr>
+                                <td>13</td>
+                                <td>HMiccelar water</td>
+                                <td><input type="number" class="form-control stock-input" data-key="Skincare-Micellar water" placeholder="Jumlah"></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- TABEL SHOWCASE -->
+                <div class="table-wrapper d-none" id="showcase">
+                    <table class="table table-striped mb-0">
+                        <thead class="table-primary">
+                            <tr>
+                                <th>No</th>
+                                <th>Nama Barang</th>
+                                <th>Stok</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                           <tr>
+                                <td>1</td>
+                                <td>Outside Coklat</td>
+                                <td><input type="number" class="form-control stock-input" data-key="Showcase-Outside coklat" placeholder="Jumlah"></td>
+                            </tr>
+                             <tr>
+                                <td>2</td>
+                                <td>Outside Coffee</td>
+                                <td><input type="number" class="form-control stock-input" data-key="Showcase-Outside coffee" placeholder="Jumlah"></td>
+                            </tr>
+                            <tr>
+                                <td>3</td>
+                                <td>Outside Coklat malt</td>
+                                <td><input type="number" class="form-control stock-input" data-key="Showcase-Outside coklat malt" placeholder="Jumlah"></td>
+                            </tr>
+                             <tr>
+                                <td>4</td>
+                                <td>Outside barista blend</td>
+                                <td><input type="number" class="form-control stock-input" data-key="Showcase-Outside barista blend" placeholder="Jumlah"></td>
+                            </tr>
+                            <tr>
+                                <td>5</td>
+                                <td>U C Apple</td>
+                                <td><input type="number" class="form-control stock-input" data-key="Showcase-U c apel" placeholder="Jumlah"></td>
+                            </tr>
+                             <tr>
+                                <td>6</td>
+                                <td>U C lemon</td>
+                                <td><input type="number" class="form-control stock-input" data-key="Showcase-U c lemon" placeholder="Jumlah"></td>
+                            </tr>
+                            <tr>
+                                <td>7</td>
+                                <td>U C jeruk</td>
+                                <td><input type="number" class="form-control stock-input" data-key="Showcase-U c jeruk" placeholder="Jumlah"></td>
+                            </tr>
+                             <tr>
+                                <td>8</td>
+                                <td>Pocari</td>
+                                <td><input type="number" class="form-control stock-input" data-key="Showcase-Pocari" placeholder="Jumlah"></td>
+                            </tr>
+                            <tr>
+                                <td>9</td>
+                                <td>Buahvita Jeruk</td>
+                                <td><input type="number" class="form-control stock-input" data-key="Showcase-Buahvita jeruk" placeholder="Jumlah"></td>
+                            </tr>
+                             <tr>
+                                <td>10</td>
+                                <td>Buahvita mangga</td>
+                                <td><input type="number" class="form-control stock-input" data-key="Showcase-Buahvita mangga" placeholder="Jumlah"></td>
+                            </tr>
+                            <tr>
+                                <td>11</td>
+                                <td>Buahvita leci</td>
+                                <td><input type="number" class="form-control stock-input" data-key="Showcase-Buahvita leci" placeholder="Jumlah"></td>
+                            </tr>
+                             <tr>
+                                <td>12</td>
+                                <td>Buahvita Peach</td>
+                                <td><input type="number" class="form-control stock-input" data-key="Showcase-Buahvita peach" placeholder="Jumlah"></td>
+                            </tr>
+                            <tr>
+                                <td>13</td>
+                                <td>Buahvita apel</td>
+                                <td><input type="number" class="form-control stock-input" data-key="Showcase-Buahvita apel" placeholder="Jumlah"></td>
+                            </tr>
+                             <tr>
+                                <td>14</td>
+                                <td>Buahvita jambu</td>
+                                <td><input type="number" class="form-control stock-input" data-key="Showcase-Buahvita jambu" placeholder="Jumlah"></td>
+                            </tr>
+                            <tr>
+                                <td>15</td>
+                                <td>fitbar</td>
+                                <td><input type="number" class="form-control stock-input" data-key="Showcase-Fitbar" placeholder="Jumlah"></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- JAVASCRIPT (HARUS DI DALAM BODY, PALING BAWAH) -->
+<script>
+/* ================= TAB ================= */
+function showTable(e, id) {
+  document.querySelectorAll('.table-wrapper').forEach(t => t.classList.add('d-none'));
+  document.getElementById(id).classList.remove('d-none');
+
+  document.querySelectorAll('.tab').forEach(btn => btn.classList.remove('active'));
+  e.target.classList.add('active');
+}
+</script>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+<script>
+const supabaseUrl = "https://cafkykwogqsigoozxfol.supabase.co";
+const supabaseKey = "sb_publishable_rQdlpO_OD1SbqM0q5ELSZw_U2cXL41q";
+const dbStok = window.supabase.createClient(supabaseUrl, supabaseKey);
+/* ================= LOAD DATA ================= */
+async function loadStok() {
+  const { data } = await dbStok
+    .from("Stok_barang")
+    .select("*");
+
+  if (!data) return;
+
+  data.forEach(item => {
+    const key = item.kategori + "-" + item.nama;
+    const input = document.querySelector(`[data-key="${key}"]`);
+    if (input) input.value = item.jumlah;
+  });
+}
+
+/* ================= SIMPAN SAAT INPUT ================= */
+document.querySelectorAll(".stock-input").forEach(input => {
+  input.addEventListener("change", async () => {
+    const key = input.dataset.key;
+    const [kategori, ...namaArr] = key.split("-");
+    const nama = namaArr.join("-");
+    const jumlah = parseInt(input.value || 0);
+
+    await dbStok
+      .from("Stok_barang")
+      .upsert({ kategori, nama, jumlah }, { onConflict: "kategori,nama" });
+  });
+});
+
+/* ================= REALTIME ================= */
+dbStok
+  .channel("Stok-realtime")
+  .on(
+    "postgres_changes",
+    { event: "*", schema: "public", table: "Stok_barang" },
+    () => loadStok()
+  )
+  .subscribe();
+
+loadStok();
+</script>
+
+</body>
+</html>

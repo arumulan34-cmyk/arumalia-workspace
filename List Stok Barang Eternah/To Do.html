@@ -1,0 +1,2604 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>To Do List</title>
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css">
+<link rel="stylesheet" href="index.css">
+</head>
+
+<body class="bg-light">
+
+<div class="wrapper">
+
+    <!-- SIDEBAR -->
+    <div class="sidebar">
+        <h2 class="mb-4">Menu</h2>
+        <ul class="menu">
+            <li><a href="To Do.html" class="active">To Do List</a></li>
+            <li><a href="index.html">Stok Barang</a></li>
+            <li><a href="Laundry.html">Laundry</a></li>
+        </ul>
+    </div>
+
+    <!-- CONTENT -->
+    <div class="content">
+        <div class="container mt-5">
+
+            <h2 class="mb-4 text-center">To Do List Arum & Alia</h2>
+
+            <div class="stock-card">
+
+                <!-- TAB -->
+                <div class="card-header-custom">
+                    <div class="category-tabs">
+                        <button class="tab active" onclick="showTab('harian', event)">Harian</button>
+                        <button class="tab" onclick="showTab('mingguan', event)">Mingguan</button>
+                    </div>
+
+                    <div class="date-bar">
+                     <input type="date" class="date-input" id="tanggal">
+                     </div>
+                </div>
+
+                <!-- ================= HARIAN ================= -->
+                <div class="table-wrapper" id="harian">
+                    <table class="table table-striped">
+                        <thead class="table-primary">
+                            <tr>
+                                <th>No</th>
+                                <th>Showeroom</th>
+                                <th>Lantai 1</th>
+                                <th>Lantai 2</th>
+                                <th>Lantai 3</th>
+                                <th>Lantai 4</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+<tr>
+    <td>1</td>
+
+    <!-- Showeroom -->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="Vakum-showeroom">
+            <span>Vakum</span>
+            </div>
+
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+
+    <!-- Lantai 1 -->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="Vakum-lt1">
+            <span>Vakum</span>
+            </div>
+
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+
+    <!-- Lantai 2 -->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="Vakum-lt2">
+            <span>Vakum</span>
+            </div>
+
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+
+    <!-- Lantai 3 -->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="Vakum-lt3">
+            <span>Vakum</span>
+            </div>
+
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+
+    <!-- Lantai 4 -->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="Vakum-lt4">
+            <span>Vakum</span>
+            </div>
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+</tr>
+
+<tr>
+    <td>2</td>
+
+    <!-- Showeroom -->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="Pel-showeroom">
+            <span>Pel</span>
+            </div>
+
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+
+    <!-- Lantai 1 -->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="Pel-lt1">
+            <span>Pel</span>
+            </div>
+
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+
+    <!-- Lantai 2 -->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="Pel-lt2">
+            <span>Pel</span>
+            </div>
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+
+    <!-- Lantai 3 -->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="Pel-lt3">
+            <span>Pel</span>
+            </div>
+
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+
+    <!-- Lantai 4 -->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="Pel-lt4">
+            <span>Pel</span>
+            </div>
+
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+</tr>
+
+<tr>
+    <td>3</td>
+
+    <!-- Showeroom -->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="LapMejaHitam-showeroom">
+            <span>Lap meja hitam</span>
+            </div>
+
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+
+    <!-- Lantai 1 -->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="LapMeja-lt1">
+            <span>Lap meja</span>
+            </div>
+
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+
+    <!-- Lantai 2 -->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="LapBantalanGym-lt2">
+            <span>Lap bantalan gym</span>
+            </div>
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+
+    <!-- Lantai 3 -->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="LapKursi-lt3">
+            <span>Lap kursi</span>
+            </div>
+
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+
+    <!-- Lantai 4 -->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="LapAlatPilates-lt4">
+            <span>lap alat pilates</span>
+            </div>
+
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+</tr>
+
+<tr>
+    <td>4</td>
+
+    <!-- Showeroom -->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="LapRakHairCare-showeroom">
+            <span>Lap rak hair care</span>
+            </div>
+
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+
+    <!-- Lantai 1 -->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="LapKursi-lt1">
+            <span>Lap kursi</span>
+            </div>
+
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+
+    <!-- Lantai 2 -->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="LapSpeaker-lt2">
+            <span>Lap speaker</span>
+            </div>
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+
+    <!-- Lantai 3 -->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="LapMeja-lt3">
+            <span>Lap meja</span>
+            </div>
+
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+
+    <!-- Lantai 4 -->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="LapKaca-lt4">
+            <span>Lap kaca</span>
+            </div>
+
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+</tr>
+
+<tr>
+    <td>5</td>
+
+    <!-- Showeroom -->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="LapRakBodyCare-showeroom">
+            <span>Lap rak body care</span>
+            </div>
+
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+
+    <!-- Lantai 1 -->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="LapTanamanHias-lt1">
+            <span>Lap tanaman hias</span>
+            </div>
+
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+
+    <!-- Lantai 2 -->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="LapAmbalan-lt2">
+            <span>Lap ambalan</span>
+            </div>
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+
+    <!-- Lantai 3 -->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="LapLampuLed-lt3">
+            <span>Lap lampu led</span>
+            </div>
+
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+
+    <!-- Lantai 4 -->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="LapLoker-lt4">
+            <span>Lap loker</span>
+            </div>
+
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+</tr>
+
+<tr>
+    <td>6</td>
+
+    <!-- Showeroom -->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="LapRakMakeup-showeroom">
+            <span>Lap rak make up</span>
+            </div>
+
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+
+    <!-- Lantai 1 -->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="LapKacaPintu-lt1">
+            <span>Lap kaca pintu</span>
+            </div>
+
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+
+    <!-- Lantai 2 -->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="LapLampuLed-lt2">
+            <span>Lap lampu led</span>
+            </div>
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+
+    <!-- Lantai 3 -->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="LapKaca-lt3">
+            <span>Lap kaca</span>
+            </div>
+
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+
+    <!-- Lantai 4 -->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="SikatWastafel-lt4">
+            <span>Sikat wastafel</span>
+            </div>
+
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+</tr>
+
+<tr>
+    <td>7</td>
+
+    <!-- Showeroom -->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="LapKaca-showeroom">
+            <span>Lap kaca</span>
+            </div>
+
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+
+    <!-- Lantai 1 -->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="LapShowcase-lt1">
+            <span>Lap showcase</span>
+            </div>
+
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+
+    <!-- Lantai 2 -->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="LapTreadmill-lt2">
+            <span>Lap treatmil</span>
+            </div>
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+
+    <!-- Lantai 3 -->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="LapPintu-lt3">
+            <span>Lap pintu</span>
+            </div>
+
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+
+    <!-- Lantai 4 -->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="SikatCloset-lt4">
+            <span>sikat closet</span>
+            </div>
+
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+</tr>
+
+<tr>
+    <td>8</td>
+
+    <!-- Showeroom -->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="BersihinWastafel-showeroom">
+            <span>Bersihin wastafel</span>
+            </div>
+
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+
+    <!-- Lantai 1 -->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="LapLemariJualan-lt1">
+            <span>Lap lemari jualan</span>
+            </div>
+
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+
+    <!-- Lantai 2 -->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="LapDumble-lt2">
+            <span>Lap Dumbel</span>
+            </div>
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+
+    <!-- Lantai 3 -->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="LapTrayMinyak-lt3">
+            <span>Lap tray minyak</span>
+            </div>
+
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+
+    <!-- Lantai 4 -->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="LapDumble-lt4">
+            <span>Lap Dumble</span>
+            </div>
+
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+</tr>
+
+<tr>
+    <td>9</td>
+
+    <!-- Showeroom -->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="AngkatKarpet-showeroom">
+            <span>angkat Karpet</span>
+            </div>
+
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+
+    <!-- Lantai 1 -->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="LapSpeaker-lt1">
+            <span>Lap speaker</span>
+            </div>
+
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+
+    <!-- Lantai 2 -->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="LapKaca-lt2">
+            <span>Lap kaca</span>
+            </div>
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+
+    <!-- Lantai 3 -->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="LapLoker-lt3">
+            <span>Lap loker</span>
+            </div>
+
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+
+    <!-- Lantai 4 -->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="LapBolaKecil-lt4">
+            <span>Lap Bola Kecil</span>
+            </div>
+
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+</tr>
+
+<tr>
+    <td>10</td>
+
+    <!-- Showeroom -->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox"  data-id="Lap-showeroom">
+            <span>Lap shower</span>
+            </div>
+
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+
+    <!-- Lantai 1 -->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="LapKaca-lt1">
+            <span>Lap kaca</span>
+            </div>
+
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+
+    <!-- Lantai 2 -->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="LapLoker-lt2">
+            <span>Lap loker</span>
+            </div>
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+
+    <!-- Lantai 3 -->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="SikatWastafel-lt3">
+            <span>sikat wastafel</span>
+            </div>
+
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+
+    <!-- Lantai 4 -->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="LapBingkaiFoto-lt4">
+            <span>Lap Bingkai Foto</span>
+            </div>
+
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+</tr>
+
+<tr>
+    <td>11</td>
+
+    <!-- Showeroom -->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="LapAtasHanger-showeroom">
+            <span>Lap Atas Hanger</span>
+            </div>
+
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+
+    <!-- Lantai 1 -->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="AngkatKarpet-lt1">
+            <span>Angkat Karpet</span>
+            </div>
+
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+
+    <!-- Lantai 2 -->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="LapMejaHitam-lt2">
+            <span>Lap meja hitam</span>
+            </div>
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+
+    <!-- Lantai 3 -->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="SikatCloset-lt3">
+            <span>sikat closet</span>
+            </div>
+
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+
+    <!-- Lantai 4 -->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="LapMejaPutih-lt4">
+            <span>Lap Meja Putih</span>
+            </div>
+
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+</tr>
+
+<tr>
+    <td>12</td>
+
+    <!-- Showeroom -->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="Kosong2-showeroom">
+            <span>-</span>
+            </div>
+
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+
+    <!-- Lantai 1 -->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="BersihinCloset-lt1">
+            <span>Bersihin closet</span>
+            </div>
+
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+
+    <!-- Lantai 2 -->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="SikatCloset-lt2">
+            <span>sikat closet</span>
+            </div>
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+
+    <!-- Lantai 3 -->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="BersihinLampu-lt3">
+            <span>Bersihin Lampu</span>
+            </div>
+
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+
+    <!-- Lantai 4 -->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="LapDispenser-lt4">
+            <span>Lap Dispenser</span>
+            </div>
+
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+</tr>
+
+<tr>
+    <td>13</td>
+
+    <!-- Showeroom -->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="Kosong3-showeroom">
+            <span>-</span>
+            </div>
+
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+
+    <!-- Lantai 1 -->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="BersihinWastafel-lt1">
+            <span>Bersihin wastafel</span>
+            </div>
+
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+
+    <!-- Lantai 2 -->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="BersihinWastafel-lt2">
+            <span>sikat wastafel</span>
+            </div>
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+
+    <!-- Lantai 3 -->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="LapRakBungan-lt3">
+            <span>Lap Rak Bunga</span>
+            </div>
+
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+
+    <!-- Lantai 4 -->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="laprakRak-lt4">
+            <span>Lap Rak-Rak</span>
+            </div>
+
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+</tr>
+
+<tr>
+    <td>14</td>
+
+    <!-- Showeroom -->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="Kosong11-showeroom">
+            <span>-</span>
+            </div>
+
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+
+    <!-- Lantai 1 -->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="PelTangga-lt1">
+            <span>Pel tangga</span>
+            </div>
+
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+
+    <!-- Lantai 2 -->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="PelTangga-lt2">
+            <span>Pel tangga</span>
+            </div>
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+
+    <!-- Lantai 3 -->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="PelTangga-lt3">
+            <span>Pel tangga</span>
+            </div>
+
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+
+    <!-- Lantai 4 -->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="PelTangga-lt4">
+            <span>Pel Tangga</span>
+            </div>
+
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+</tr>
+
+<tr>
+    <td>15</td>
+
+    <!-- Showeroom -->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="Kosong12-showeroom">
+            <span>-</span>
+            </div>
+
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+
+    <!-- Lantai 1 -->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="SapuTangga-lt1">
+            <span>Sapu tangga</span>
+            </div>
+
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+
+    <!-- Lantai 2 -->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="SapuTangga-lt2">
+            <span>Sapu tangga</span>
+            </div>
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+
+    <!-- Lantai 3 -->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="SapuTangga-lt3">
+            <span>Sapu Tangga</span>
+            </div>
+
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+
+    <!-- Lantai 4 -->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="SapuTangga-lt4">
+            <span>Sapu Tangga</span>
+            </div>
+
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+</tr>
+</tbody>
+                    </table>
+                </div>
+
+                <!-- ================= MINGGUAN ================= -->
+                <div class="table-wrapper" id="mingguan" style="display:none;">
+                    <table class="table table-striped">
+                        <thead class="table-primary">
+                            <tr>
+                                <th>No</th>
+                                <th>Showeroom</th>
+                                <th>Lantai 1</th>
+                                <th>Lantai 2</th>
+                                <th>Lantai 3</th>
+                                <th>Lantai 4</th>
+                                <th>general</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+    <tr>
+        <td>1</td>
+    <!-- Showeroom -->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="LapBilik-showeroom" data-kategori="mingguan">
+            <span>Lap atas bilik</span>
+            </div>
+
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+
+    <!-- Lantai 1 -->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="BersihinKantorIbu-lt1" data-kategori="mingguan">
+            <span>Bersihin kantor ibu</span>
+            </div>
+
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+
+    <!-- Lantai 2 -->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="LapBesiAlatGym-lt2" data-kategori="mingguan">
+            <span>Lap besi alat gym</span>
+            </div>
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+
+    <!-- Lantai 3 -->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="LapBawahKasurSpa-lt3" data-kategori="mingguan">
+            <span>Lap Bawah Kasur Spa</span>
+            </div>
+
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+
+    <!-- Lantai 4 -->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="LapBolaKecil-lt4" data-kategori="mingguan">
+            <span>Lap bola kecil</span>
+            </div>
+
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+
+     <!-- General-->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="BersihinVakum-general" data-kategori="mingguan">
+            <span>Bersihin vakum</span>
+            </div>
+
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+</tr>
+
+<tr>
+ <td>2</td>
+    <!-- Showeroom -->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="LapLokerWastafel-showeroom" data-kategori="mingguan">
+            <span>Lap loker wastafel</span>
+            </div>
+
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+
+    <!-- Lantai 1 -->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="BersihinKantorKaryawan-lt1" data-kategori="mingguan">
+            <span>Bersihin kantor karyawan</span>
+            </div>
+
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+
+    <!-- Lantai 2 -->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="SikatKamarMandi-lt2" data-kategori="mingguan">
+            <span>Sikat Kamar mandi</span>
+            </div>
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+
+    <!-- Lantai 3 -->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="LapRakSepatu-lt3" data-kategori="mingguan">
+            <span>Lap rak sepatu</span>
+            </div>
+
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+
+    <!-- Lantai 4 -->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="LapBolaBesar-lt4" data-kategori="mingguan">
+            <span>Lap bola besar</span>
+            </div>
+
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+
+     <!-- General-->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="LapPeganganTangga-general" data-kategori="mingguan">
+            <span>Lap pegangan tangga</span>
+            </div>
+
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+</tr>
+
+<tr>
+ <td>3</td>
+    <!-- Showeroom -->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="LapTiangHanger-showeroom" data-kategori="mingguan">
+            <span>Lap tiang hanger</span>
+            </div>
+
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+
+    <!-- Lantai 1 -->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="BersihinJanitor-lt1" data-kategori="mingguan">
+            <span>Bersihin Janitor</span>
+            </div>
+
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+
+    <!-- Lantai 2 -->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="BersihinKerakWastafel-lt2" data-kategori="mingguan">
+            <span>Bersihinn kerak wastafel</span>
+            </div>
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+
+    <!-- Lantai 3 -->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="LapTanamanHias-lt3" data-kategori="mingguan">
+            <span>Lap tanaman hias</span>
+            </div>
+
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+
+    <!-- Lantai 4 -->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="BersihinMatras-lt4" data-kategori="mingguan">
+            <span>Bersihin Mattras</span>
+            </div>
+
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+
+     <!-- General-->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="BersihinKabangKabang-general" data-kategori="mingguan">
+            <span>Bersihin kabang'</span>
+            </div>
+
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+</tr>
+
+<tr>
+ <td>4</td>
+    <!-- Showeroom -->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="LapTempatHanduk-showeroom"  data-kategori="mingguan">
+            <span>Lap tempat handuk</span>
+            </div>
+
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+
+    <!-- Lantai 1 -->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="SikatKamarMandi-lt1" data-kategori="mingguan">
+            <span>Sikat Kamar mandi</span>
+            </div>
+
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+
+    <!-- Lantai 2 -->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="BersihinKerakCloset-lt2" data-kategori="mingguan">
+            <span>Bersihin kerak closet</span>
+            </div>
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+
+    <!-- Lantai 3 -->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="BersihinDapur-lt3" data-kategori="mingguan">
+            <span>Bersihin dapur</span>
+            </div>
+
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+
+    <!-- Lantai 4 -->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="LapBingkai-lt4" data-kategori="mingguan">
+            <span>Lap bingkai</span>
+            </div>
+
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+
+     <!-- General-->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="BersihinLift-general" data-kategori="mingguan">
+            <span>Bersihin lift</span>
+            </div>
+
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+</tr>
+
+<tr>
+ <td>5</td>
+    <!-- Showeroom -->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="LapLukisan-showeroom" data-kategori="mingguan">
+            <span>lap lukisan</span>
+            </div>
+
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+
+    <!-- Lantai 1 -->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="BersihinKerakWastafel-lt1" data-kategori="mingguan">
+            <span>Bersihin kerak wastafel</span>
+            </div>
+
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+
+    <!-- Lantai 2 -->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="BersihinBawahTreadmill-lt2" data-kategori="mingguan">
+            <span>Bersihin bawah treadmill</span>
+            </div>
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+
+    <!-- Lantai 3 -->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="CuciPanci-lt3" data-kategori="mingguan">
+            <span>cuci panci</span>
+            </div>
+
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+
+    <!-- Lantai 4 -->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="MaintenenceAlatPilates-lt4" data-kategori="mingguan">
+            <span>Maintenance alat  pilates</span>
+            </div>
+
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+
+     <!-- General-->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="BersihinTempatSampah-general" data-kategori="mingguan">
+            <span>Bersihin tempat sampah</span>
+            </div>
+
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+</tr>
+
+<tr>
+ <td>6</td>
+    <!-- Showeroom -->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="SikatKeset-showeroom" data-kategori="mingguan">
+            <span>sikat keset</span>
+            </div>
+
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+
+    <!-- Lantai 1 -->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="BersihinKerakCloset-lt1" data-kategori="mingguan">
+            <span>Bersihin kerak closet</span>
+            </div>
+
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+
+    <!-- Lantai 2 -->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="Kosong2-lt2" data-kategori="mingguan">
+            <span>-</span>
+            </div>
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+
+    <!-- Lantai 3 -->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="CuciRendamanKaki-lt3" data-kategori="mingguan">
+            <span>Cuci rendaman kaki</span>
+            </div>
+
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+
+    <!-- Lantai 4 -->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="KasihPelumas-lt4" data-kategori="mingguan">
+            <span>Kasih pelumas</span>
+            </div>
+
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+
+     <!-- General-->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="BersihinTembokTangga-general" data-kategori="mingguan">
+            <span>Bersihin tembok tangga</span>
+            </div>
+
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+</tr>
+
+<tr>
+ <td>7</td>
+    <!-- Showeroom -->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="Kosong4-showeroom" data-kategori="mingguan">
+            <span>-</span>
+            </div>
+
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+
+    <!-- Lantai 1 -->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="SikatKeset-lt1" data-kategori="mingguan">
+            <span>Sikat keset</span>
+            </div>
+
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+
+    <!-- Lantai 2 -->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="Kosong3-lt2" data-kategori="mingguan">
+            <span>-</span>
+            </div>
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+
+    <!-- Lantai 3 -->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="LapPijakanKakiSpa-lt3" data-kategori="mingguan">
+            <span>Lap Pijakan Kaki Spa</span>
+            </div>
+
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+
+    <!-- Lantai 4 -->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="SikatAlatPilates-lt4" data-kategori="mingguan">
+            <span>sikat alat pilates</span>
+            </div>
+
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+
+     <!-- General-->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="Kosong1-general" data-kategori="mingguan">
+            <span>-</span>
+            </div>
+
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+</tr>
+
+<tr>
+ <td>8</td>
+    <!-- Showeroom -->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="Kosong5-showeroom" data-kategori="mingguan">
+            <span>-</span>
+            </div>
+
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+
+    <!-- Lantai 1 -->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="Kosong1-lt1" data-kategori="mingguan">
+            <span>-</span>
+            </div>
+
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+
+    <!-- Lantai 2 -->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="Kosong4-lt2" data-kategori="mingguan">
+            <span>-</span>
+            </div>
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+
+    <!-- Lantai 3 -->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="AngkatAngkat-lt3" data-kategori="mingguan">
+            <span>Angkat-angkat</span>
+            </div>
+
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+
+    <!-- Lantai 4 -->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="SikatKamarMandi-lt4" data-kategori="mingguan">
+            <span>Sikat kamar mandi</span>
+            </div>
+
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+
+     <!-- General-->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="Kosong2-general" data-kategori="mingguan">
+            <span>-</span>
+            </div>
+
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+</tr>
+
+<tr>
+ <td>9</td>
+    <!-- Showeroom -->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="Kosong6-showeroom" data-kategori="mingguan">
+            <span>-</span>
+            </div>
+
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+
+    <!-- Lantai 1 -->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="Kosong2-lt1" data-kategori="mingguan">
+            <span>-</span>
+            </div>
+
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+
+    <!-- Lantai 2 -->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="Kosong5-lt2" data-kategori="mingguan">
+            <span>-</span>
+            </div>
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+
+    <!-- Lantai 3 -->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="LapPembatasSpa-lt3" data-kategori="mingguan">
+            <span>Lap Pembatas spa</span>
+            </div>
+
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+
+    <!-- Lantai 4 -->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="BersihinKerakWastafel-lt4" data-kategori="mingguan">
+            <span>Bersihin kerak wastafel</span>
+            </div>
+
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+
+     <!-- General-->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="Kosong3-general" data-kategori="mingguan">
+            <span>-</span>
+            </div>
+
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+</tr>
+
+<tr>
+ <td>10</td>
+    <!-- Showeroom -->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="Kosong7-showeroom" data-kategori="mingguan">
+            <span>-</span>
+            </div>
+
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+
+    <!-- Lantai 1 -->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="Kosong3-lt1" data-kategori="mingguan">
+            <span>-</span>
+            </div>
+
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+
+    <!-- Lantai 2 -->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="Kosong6-lt2" data-kategori="mingguan">
+            <span>-</span>
+            </div>
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+
+    <!-- Lantai 3 -->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="SikatKamarMandi-lt3" data-kategori="mingguan">
+            <span>Sikat kamar mandi</span>
+            </div>
+
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+
+    <!-- Lantai 4 -->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="BersihinKerakCloset-lt4" data-kategori="mingguan">
+            <span>Bersihin Kerak closet</span>
+            </div>
+
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+
+     <!-- General-->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="Kosong4-general" data-kategori="mingguan">
+            <span>-</span>
+            </div>
+
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+</tr>
+
+<tr>
+ <td>11</td>
+    <!-- Showeroom -->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="Kosong8-showeroom" data-kategori="mingguan">
+            <span>-</span>
+            </div>
+
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+
+    <!-- Lantai 1 -->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="Kosong4-lt1" data-kategori="mingguan">
+            <span>-</span>
+            </div>
+
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+
+    <!-- Lantai 2 -->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="Kosong7-lt2" data-kategori="mingguan">
+            <span>-</span>
+            </div>
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+
+    <!-- Lantai 3 -->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="BersihinKerakWastafel-lt3" data-kategori="mingguan">
+            <span>Bersihin kerak wastafel</span>
+            </div>
+
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+
+    <!-- Lantai 4 -->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="SikatKeset-lt4" data-kategori="mingguan">
+            <span>Sikat keset</span>
+            </div>
+
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+
+     <!-- General-->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="Kosong5-general" data-kategori="mingguan">
+            <span>-</span>
+            </div>
+
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+</tr>
+
+<tr>
+ <td>12</td>
+    <!-- Showeroom -->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="Kosong9-showeroom" data-kategori="mingguan">
+            <span>-</span>
+            </div>
+
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+
+    <!-- Lantai 1 -->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="Kosong5-lt1" data-kategori="mingguan">
+            <span>-</span>
+            </div>
+
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+
+    <!-- Lantai 2 -->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="Kosong8-lt2" data-kategori="mingguan">
+            <span>-</span>
+            </div>
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+
+    <!-- Lantai 3 -->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="BersihinKerakCloset-lt3" data-kategori="mingguan">
+            <span>Bersihin kerak closet</span>
+            </div>
+
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+
+    <!-- Lantai 4 -->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="Kosong6-lt4" data-kategori="mingguan">
+            <span>-</span>
+            </div>
+
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+
+     <!-- General-->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="Kosong6-general" data-kategori="mingguan">
+            <span>-</span>
+            </div>
+
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+</tr>
+
+<tr>
+ <td>13</td>
+    <!-- Showeroom -->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="Kosong10-showeroom" data-kategori="mingguan">
+            <span>-</span>
+            </div>
+
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+
+    <!-- Lantai 1 -->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="Kosong6-lt1" data-kategori="mingguan">
+            <span>-</span>
+            </div>
+
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+
+    <!-- Lantai 2 -->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="Kosong9-lt2" data-kategori="mingguan">
+            <span>-</span>
+            </div>
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+
+    <!-- Lantai 3 -->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="Kosong2-lt3" data-kategori="mingguan">
+            <span>-</span>
+            </div>
+
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+
+    <!-- Lantai 4 -->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="Kosong7-lt4" data-kategori="mingguan">
+            <span>-</span>
+            </div>
+
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+
+     <!-- General-->
+    <td>
+            <div class="todo-top">
+            <input type="checkbox" data-id="Kosong7-general" data-kategori="mingguan">
+            <span>-</span>
+            </div>
+
+            <select class="worker">
+                <option value="">-</option>
+                <option>Arum</option>
+                <option>Alia</option>
+                <option>Berdua</option>
+            </select>
+    </td>
+</tr>
+                        </tbody>
+                    </table>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script> 
+
+<script>
+    function getStartOfWeek(dateStr) {
+  const d = new Date(dateStr);
+  const day = d.getDay(); // 0 = Minggu
+  const diff = d.getDate() - day + (day === 0 ? -6 : 1);
+  return new Date(d.setDate(diff)).toISOString().split("T")[0];
+}
+</script>
+
+<script>
+const supabaseUrl = "https://cafkykwogqsigoozxfol.supabase.co";
+const supabaseKey = "sb_publishable_rQdlpO_OD1SbqM0q5ELSZw_U2cXL41q";
+const db = window.supabase.createClient(supabaseUrl, supabaseKey);
+
+/* ---------------- LOAD DATA ---------------- */
+async function loadTodos() {
+     // 🔄 RESET checkbox & dropdown dulu
+  document.querySelectorAll("input[type='checkbox']").forEach(cb => {
+    cb.checked = false;
+    const select = cb.closest("td")?.querySelector(".worker");
+    if (select) select.value = "";
+  });
+
+  const input = document.getElementById("tanggal");
+
+  // Isi tanggal hari ini kalau kosong
+ const today = new Date();
+const yyyy = today.getFullYear();
+const mm = String(today.getMonth() + 1).padStart(2, "0");
+const dd = String(today.getDate()).padStart(2, "0");
+const todayStr = `${yyyy}-${mm}-${dd}`;
+
+if (!window.tanggalManual) {
+  input.value = todayStr;
+}
+
+const tanggal = input.value;
+
+  // 1️⃣ Load HARiAN sesuai tanggal
+  const { data: harian, error: errHarian } = await db
+    .from("Todos")
+    .select("*")
+    .eq("kategori", "harian")
+    .eq("tanggal", tanggal);
+
+  if (errHarian) console.error("Load harian error:", errHarian);
+
+  // 2️⃣ Load MINGGUAN (tidak reset, tampil selalu)
+  const startWeek = getStartOfWeek(tanggal);
+
+const { data: mingguan, error: errMingguan } = await db
+  .from("Todos")
+  .select("*")
+  .eq("kategori", "mingguan")
+.eq("tanggal", startWeek);
+
+console.log("Harian:", harian);
+console.log("Mingguan:", mingguan);
+
+  /* --- RENDER HARiAN --- */
+  (harian || []).forEach(todo => {
+    const checkbox = document.querySelector(`[data-id="${todo.title}-${todo.lokasi}"]`);
+    if (!checkbox) return;
+    const select = checkbox.closest("td").querySelector(".worker");
+    checkbox.checked = todo.is_done ?? false;
+    if (select) select.value = todo.worker ?? "";
+  });
+
+  /* --- RENDER MINGGUAN --- */
+  (mingguan || []).forEach(todo => {
+    const checkbox = document.querySelector(`[data-id="${todo.title}-${todo.lokasi}"]`);
+    if (!checkbox) return;
+    const select = checkbox.closest("td").querySelector(".worker");
+    checkbox.checked = todo.is_done ?? false;
+    if (select) select.value = todo.worker ?? "";
+  });
+}
+
+/* ---------------- SAVE TODO ---------------- */
+async function saveTodo(title, lokasi, is_done, worker, kategori = "harian") {
+  let tanggal = document.getElementById("tanggal").value;
+
+  // kalau kategori mingguan → pakai tanggal awal minggu
+  if (kategori === "mingguan") {
+    tanggal = getStartOfWeek(tanggal);
+  }
+
+  const { error } = await db.from("Todos").upsert(
+    { title, lokasi, tanggal, kategori, is_done, worker },
+    { onConflict: "title,lokasi,tanggal,kategori" }
+  );
+
+  if (error) console.error("Save error:", error);
+}
+
+/* ---------------- DOM READY ---------------- */
+document.addEventListener("DOMContentLoaded", () => {
+  loadTodos();
+  attachListeners();
+
+  /* ganti tanggal → reload data harian */
+  document.getElementById("tanggal").addEventListener("change", loadTodos);
+});
+
+/* ---------------- ATTACH EVENT LISTENER ---------------- */
+function attachListeners() {
+  /* checkbox */
+  document.querySelectorAll("input[type='checkbox']").forEach(cb => {
+    if (!cb.dataset.listener) { // attach sekali saja
+      cb.addEventListener("change", async () => {
+        const [title, lokasi] = cb.dataset.id.split("-");
+        const worker = cb.closest("td").querySelector(".worker")?.value || "";
+        const kategori = cb.dataset.kategori || "harian";
+        await saveTodo(title, lokasi, cb.checked, worker, kategori);
+      });
+      cb.dataset.listener = true;
+    }
+  });
+
+  /* dropdown */
+  document.querySelectorAll(".worker").forEach(select => {
+    if (!select.dataset.listener) {
+      select.addEventListener("change", async () => {
+        const cb = select.closest("td").querySelector("input[type='checkbox']");
+        if (!cb) return;
+        const [title, lokasi] = cb.dataset.id.split("-");
+        const kategori = cb.dataset.kategori || "harian";
+        await saveTodo(title, lokasi, cb.checked, select.value, kategori);
+      });
+      select.dataset.listener = true;
+    }
+  });
+}
+</script>
+
+<script>
+function showTab(tab, event) {
+  // pindahkan active button
+  document.querySelectorAll(".tab").forEach(btn => btn.classList.remove("active"));
+  event.target.classList.add("active");
+
+  // sembunyikan semua tab
+  document.querySelectorAll(".tab-content, .table-wrapper").forEach(el => el.style.display = "none");
+
+  // tampilkan tab yang dipilih
+  const active = document.getElementById(tab);
+  if (active) active.style.display = "block";
+}
+</script>

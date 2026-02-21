@@ -1,0 +1,160 @@
+/* LAYOUT */
+.wrapper {
+    display: flex;
+    min-height: 100vh;
+    background: #cbd9e6;
+}
+
+.sidebar {
+    width: 220px;
+    background: #f5efeb;
+    padding: 20px;
+}
+
+.content {
+    flex: 1;
+}
+
+/* CARD BESAR */
+.stock-card {
+    background: #2f4156;
+    border-radius: 18px;
+    box-shadow: 0 8px 24px #2f4156;
+    overflow: hidden;
+    margin-top: 20px;
+}
+
+/* HEADER AREA (TEMPAT PILL) */
+.card-header-custom {
+    padding: 16px 20px;
+    background: #667ca1;
+}
+
+/* PILL NAV */
+.category-tabs {
+    display: inline-flex;
+    background: #f5efeb;
+    border-radius: 30px;
+    padding: 6px;
+}
+
+/* TAB */
+.category-tabs .tab {
+    border: none;
+    background: transparent;
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+/* TAB AKTIF */
+.category-tabs .tab.active {
+    background: #cbd9e6;
+    font-weight: 600;
+}
+
+/* WRAPPER TABEL */
+.table-wrapper {
+    padding: 20px;
+}
+
+/* Hilangin titik list */
+.menu {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+/* Jarak antar menu */
+.menu li {
+    margin-bottom: 10px;
+}
+
+/* Bentuk kotak menu */
+.menu a {
+    display: block;
+    padding: 12px 16px;
+    background: #cbd9e6;
+    border-radius: 12px;
+    text-decoration: none;
+    font-weight: 500;
+    transition: 0.2s;
+}
+
+/* Menu aktif */
+.menu a.active {
+    background: #2f4156;
+}
+
+thead th {
+    text-align: center;
+}
+
+.btn-primary {
+    background-color: #f5efeb;   
+    color: #111;
+}
+
+.btn-tambah {
+    background-color: #dbfedb;
+    color: #000000;
+    border: none;
+    transition: all 0.2s ease;
+}
+
+.btn-tambah:hover {
+    background-color: #2f4156;
+    color: white;
+}
+
+.btn-tambah:active,
+.btn-tambah:focus {
+    color: #111;
+    box-shadow: none;
+}
+.todo-box {
+    display: flex;
+    flex-direction: column;   /* bikin isi jadi ke bawah */
+    gap: 4px;
+    background: #f5f7fb;
+    padding: 6px 8px;
+    border-radius: 8px;
+}
+
+/* baris atas: checkbox + teks sejajar */
+.todo-box span,
+.todo-box input[type="checkbox"] {
+    display: inline-block;
+}
+
+.todo-box input[type="checkbox"] {
+    margin-right: 4px;
+}
+
+/* dropdown di bawah full lebar */
+.worker {
+    border: none;
+    background: transparent;
+    font-size: 13px;
+    width: 100%;
+}
+
+.card-header-custom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between; /* kiri & kanan */
+    padding: 16px;
+}
+
+.date-bar {
+    margin-bottom: 10px;   /* jarak ke pill */
+}
+
+.date-input {
+    width: 200px;          /* pendek */
+    border-radius: 10px;
+    padding: 6px 10px;
+    border: none;
+    background: #e9eef6;
+}
